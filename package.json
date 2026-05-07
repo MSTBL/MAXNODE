@@ -1,0 +1,43 @@
+{
+  "name": "tree-forum",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node scripts/dev-start.mjs",
+    "dev:server": "nodemon --watch src --ext js,json src/server.js",
+    "dev:client": "vite --host 0.0.0.0 --port 5173 --strictPort",
+    "build": "vite build",
+    "start": "node src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@ant-design/icons": "^6.2.2",
+    "@fastify/static": "^9.1.3",
+    "@fastify/multipart": "^7.0.0",
+    "@fastify/rate-limit": "^10.0.0",
+    "@uiw/react-md-editor": "^4.0.8",
+    "antd": "^6.3.7",
+    "dotenv": "^17.4.2",
+    "fastify": "^5.8.5",
+    "cheerio": "^1.0.0-rc.12",
+    "undici": "^5.3.0",
+    "pg": "^8.20.0",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "zod": "^4.3.6",
+    "react-markdown": "^8.0.5",
+    "remark-gfm": "^3.0.1",
+    "rehype-sanitize": "^6.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.1",
+    "concurrently": "^9.2.1",
+    "nodemon": "^3.1.14",
+    "vite": "^8.0.10"
+  }
+}

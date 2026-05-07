@@ -1,0 +1,254 @@
+:root {
+  color-scheme: light;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background:
+    radial-gradient(circle at 10% 20%, rgba(239, 231, 216, 0.9), transparent 30%),
+    radial-gradient(circle at 90% 0%, rgba(226, 236, 239, 0.85), transparent 28%),
+    linear-gradient(180deg, #f7f2ea 0%, #efe8d9 100%);
+  color: #1d1b16;
+}
+
+.app-shell {
+  min-height: 100vh;
+  background: transparent;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 24px;
+  backdrop-filter: blur(16px);
+  background: linear-gradient(135deg, rgba(31, 58, 90, 0.96), rgba(33, 79, 122, 0.92));
+  box-shadow: 0 12px 30px rgba(31, 58, 90, 0.18);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  flex-wrap: wrap;
+  height: auto;
+  line-height: normal;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.app-header .ant-space {
+  flex-wrap: wrap;
+}
+
+.app-content {
+  width: min(1600px, calc(100% - 24px));
+  margin: 24px auto 40px;
+}
+
+.hero-row {
+  margin-bottom: 8px;
+}
+
+.hero-card {
+  min-height: 100%;
+}
+
+.product-panel {
+  border-radius: 18px;
+}
+
+.composer-editor {
+  min-height: 420px;
+}
+
+.composer-preview {
+  min-height: 220px;
+  max-height: 380px;
+  overflow: auto;
+}
+
+.composer-editor .w-md-editor {
+  border-radius: 14px;
+  box-shadow: none;
+  border: 1px solid rgba(33, 79, 122, 0.15);
+}
+
+.composer-editor .w-md-editor-text-pre,
+.composer-editor .w-md-editor-text-input,
+.composer-editor .w-md-editor-text,
+.composer-editor .w-md-editor-preview {
+  font-size: 15.5px;
+  line-height: 1.7;
+}
+
+.stat-card {
+  height: 100%;
+}
+
+.stat-card .ant-card-body {
+  min-height: 96px;
+}
+
+.stat-card .ant-statistic-title {
+  color: rgba(0, 0, 0, 0.58);
+}
+
+.stat-card .ant-statistic-content {
+  font-size: 18px;
+}
+
+.glass-card {
+  box-shadow: 0 18px 40px rgba(33, 58, 90, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(16px);
+  border-radius: 20px;
+}
+
+.node-section-card {
+  min-height: 100%;
+  border-radius: 18px;
+}
+
+.node-path-card {
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(33, 79, 122, 0.08), rgba(255, 255, 255, 0.75));
+  border: 1px solid rgba(33, 79, 122, 0.12);
+}
+
+.node-content {
+  white-space: pre-wrap;
+  line-height: 1.72;
+  font-size: 15.5px;
+  padding: 16px;
+  border-radius: 12px;
+  background: rgba(244, 241, 234, 0.72);
+  border: 1px solid #e3dac8;
+}
+
+.markdown-render {
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.markdown-render img {
+  max-width: 100%;
+  border-radius: 12px;
+}
+
+.markdown-inline-excerpt {
+  max-height: 140px;
+  overflow: hidden;
+}
+
+.node-jump-card {
+  height: 100%;
+  cursor: pointer;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+  border-radius: 16px;
+}
+
+.node-jump-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(33, 79, 122, 0.12);
+  border-color: rgba(33, 79, 122, 0.18);
+}
+
+.node-jump-hint {
+  color: #214f7a;
+  font-size: 12px;
+}
+
+.crumb-link {
+  color: #214f7a;
+  cursor: pointer;
+}
+
+.crumb-link:hover {
+  text-decoration: underline;
+}
+
+.loading-wrap {
+  min-height: 360px;
+  display: grid;
+  place-items: center;
+}
+
+.load-more-wrap {
+  margin-top: 16px;
+  display: flex;
+  justify-content: center;
+}
+
+@media (min-width: 1200px) {
+  .app-content {
+    max-width: 1500px;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .app-header .ant-space {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .app-header .ant-space .ant-btn {
+    flex: 1 1 auto;
+  }
+
+  .app-content {
+    width: calc(100% - 16px);
+    margin: 16px auto 32px;
+  }
+
+  .hero-card {
+    padding: 6px;
+  }
+
+  .stat-card .ant-card-body {
+    min-height: 72px;
+  }
+
+  .composer-editor {
+    min-height: 320px;
+  }
+
+  .node-content {
+    font-size: 14.5px;
+    padding: 12px;
+  }
+
+  .node-path-card,
+  .node-section-card,
+  .product-panel {
+    border-radius: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-header {
+    padding: 12px 16px;
+  }
+
+  .app-header .ant-space .ant-btn {
+    width: 100%;
+  }
+
+  .hero-card h2 {
+    font-size: 20px;
+  }
+
+  .composer-editor {
+    min-height: 260px;
+  }
+}
