@@ -18,7 +18,8 @@ export default defineConfig({
       "/health": "http://127.0.0.1:3000",
       "/upload": "http://127.0.0.1:3000",
       "/preview": "http://127.0.0.1:3000",
-      "/uploads": "http://127.0.0.1:3000"
+      "/uploads": "http://127.0.0.1:3000",
+      "/auth": "http://127.0.0.1:3000"
     }
   },
   build: {
